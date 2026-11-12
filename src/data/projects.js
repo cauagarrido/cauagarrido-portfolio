@@ -1,10 +1,46 @@
 import balloneImage from '../assets/ballone.png';
+import flowinImage from '../assets/flowin.png';
+import dnautosImage from '../assets/dnautos.jpeg';
+import ajaImage from '../assets/aja.png';
 import ecommerceImage from '../assets/ecommerce_api.jpg';
 import laisImage from '../assets/laisgarrido.png';
 import milheiroImage from '../assets/WhatsApp Image 2026-04-07 at 10.57.59.jpeg';
 import petfinderImage from '../assets/petfinder.jpg';
 
-export const projects = [
+export const featuredProjects = [
+  {
+    id: 'flowin',
+    title: 'Flowin',
+    category: 'Gestão & Colaboração',
+    image: flowinImage,
+    site: 'https://flowinhub.vercel.app/',
+    repo: 'https://github.com/cauagarrido/Flowin',
+    tags: ['Freelancer', 'Plataforma Web', '2026'],
+    description: 'Plataforma de colaboração para equipes, com hubs de trabalho, Kanban, checklists, comunicados e mensagens privadas.',
+  },
+  {
+    id: 'dnautos',
+    title: 'DNAutos Vistorias',
+    category: 'Automotivo & Consulta Veicular',
+    image: dnautosImage,
+    site: 'https://dnautosvistoria.vercel.app/',
+    repo: 'https://github.com/cauagarrido/DNAutos',
+    tags: ['Freelancer', 'Plataforma Web', '2026'],
+    description: 'Plataforma de consulta veicular com referência de preços FIPE, consulta por placa e histórico de compras.',
+  },
+  {
+    id: 'aja-lawspace',
+    title: 'Aja Lawspace',
+    category: 'Direito & Presença Digital',
+    image: ajaImage,
+    site: 'https://ajalawspace.vercel.app/',
+    repo: 'https://github.com/cauagarrido/AjaLawSpace',
+    tags: ['Freelancer', 'Site Institucional', '2026'],
+    description: 'Site institucional para apresentar serviços jurídicos com uma experiência clara, responsiva e profissional.',
+  },
+];
+
+export const projects = [...featuredProjects,
   {
     id: 'lais-garrido-arquitetura',
     title: 'Laís Garrido — Arquitetura',

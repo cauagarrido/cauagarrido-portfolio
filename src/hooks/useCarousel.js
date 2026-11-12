@@ -1,12 +1,14 @@
 import { useCallback, useRef, useState } from 'react';
 
-export function useCarousel({ itemCount, itemSelector, gap = 24 }) {
+export function useCarousel({ itemCount, itemSelector, gap }) {
   const trackRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
   const getItemStep = useCallback(() => {
-    const item = trackRef.current?.querySelector(itemSelector);
-    return (item?.offsetWidth || 300) + gap;
+    const track = trackRef.current;
+    const item = track?.querySelector(itemSelector);
+    const trackGap = gap ?? (track ? Number.parseFloat(window.getComputedStyle(track).columnGap) || 0 : 0);
+    return (item?.getBoundingClientRect().width || 300) + trackGap;
   }, [itemSelector, gap]);
 
   const scrollToIndex = useCallback((index) => {
