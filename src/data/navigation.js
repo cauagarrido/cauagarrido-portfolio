@@ -13,13 +13,13 @@ export const navLinks = [
 export const socialLinks = [
   { label: 'GitHub', href: 'https://github.com/cauagarrido', Icon: FaGithub },
   { label: 'LinkedIn', href: 'https://linkedin.com/in/cauagarrido', Icon: FaLinkedin },
-  { label: 'Instagram', href: 'https://instagram.com/cauagarrido', Icon: FaInstagram },
-  { label: 'WhatsApp', href: 'https://wa.me/71999847528', Icon: FaWhatsapp },
+  { label: 'Instagram', href: 'https://www.instagram.com/cauagarrido.dev/', Icon: FaInstagram },
+  { label: 'WhatsApp', href: 'https://wa.me/71984335513', Icon: FaWhatsapp },
   { label: 'Linktree', href: 'https://linktr.ee/cauagarrido', Icon: SiLinktree },
 ];
 
 export const siteContact = {
   email: 'cauagarrido@gmail.com',
-  whatsapp: 'https://wa.me/71999847528',
+  whatsapp: 'https://wa.me/71984335513',
   linktree: 'https://linktr.ee/cauagarrido',
 };
