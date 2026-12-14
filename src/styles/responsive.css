@@ -548,7 +548,10 @@ button { font: inherit; }
 .case-study-card-carousel { cursor: pointer; }
 .case-study-card-carousel:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid var(--accent-mint); outline-offset: 4px; }
 @media (max-width: 600px) {
-  .container { width: min(100% - 2rem, 1200px); }
+  .container {
+    width: 100%;
+    padding-inline: 1rem;
+  }
   .hero-section { padding-top: 6.5rem; }
   .hero-social-icons { flex-wrap: wrap; justify-content: center; }
   .carousel-nav-btn, .social-icon-btn, .footer-social-icons a { min-width: 44px; min-height: 44px; }
@@ -573,6 +576,23 @@ button { font: inherit; }
   .case-study-category { font-size: .68rem; letter-spacing: .1em; }
   .case-study-title { font-size: clamp(1.35rem, 6vw, 1.8rem); }
   .case-study-desc { -webkit-line-clamp: 4; }
+
+  .timeline-item-sphere {
+    gap: 0.85rem;
+  }
+
+  .timeline-card-content {
+    padding: 1.35rem 1.15rem;
+  }
+
+  .cta-banner-sphere {
+    width: 100%;
+    padding: 3rem 1rem;
+  }
+
+  .cta-banner-content {
+    width: 100%;
+  }
 }
 @media (max-width: 375px) {
   .btn-pill-primary .btn-pill-text { display: none; }

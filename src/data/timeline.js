@@ -2,12 +2,21 @@ import { Briefcase, Code2, GraduationCap, MessageSquare, Palette, Rocket } from 
 
 export const education = [
   {
-    id: 'ucsal',
-    period: '2023 — 2025',
-    title: 'Análise e Desenvolvimento de Sistemas',
-    institution: 'Universidade Católica do Salvador (Ucsal)',
+    id: 'unijorge-data-science',
+    period: 'Em andamento',
+    title: 'Ciência de Dados com IA',
+    institution: 'Centro Universitário Jorge Amado (UNIJORGE)',
     description:
-      'Formação superior focada na arquitetura de software, desenvolvimento de aplicações web e desktop, estruturas de dados, modelagem de banco de dados e engenharia de requisitos. Uso de Java, PostgreSQL, HTML5, CSS3 e JavaScript.',
+      'Formação superior voltada à ciência de dados e à inteligência artificial, preparando profissionais para enfrentar desafios contemporâneos e atuar no campo digital de forma ética, empreendedora, criativa, crítica, inovadora e investigativa, com responsabilidade social.',
+    Icon: GraduationCap,
+  },
+  {
+    id: 'ucsal',
+    period: '2023 — 2025 · Concluído',
+    title: 'Análise e Desenvolvimento de Sistemas',
+    institution: 'Universidade Católica do Salvador (UCSAL)',
+    description:
+      'Formação superior concluída, focada na arquitetura de software, desenvolvimento de aplicações web e desktop, estruturas de dados, modelagem de banco de dados e engenharia de requisitos. Uso de Java, PostgreSQL, HTML5, CSS3 e JavaScript.',
     Icon: GraduationCap,
   },
   {
